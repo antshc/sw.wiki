@@ -1,1 +1,0 @@
-As a user I want to be able access data in flexible way 
