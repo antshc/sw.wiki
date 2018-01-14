@@ -1,1 +1,0 @@
-As a user I want to be able to have access to this application after being authenticated.
