@@ -15,15 +15,14 @@ Development of the assigned task contains the following steps:
    * Run unit tests 
 
 4. Commit:
-   * Create merge request to 
-   * Specify comment for the change set
+   * Create merge request 
+   * Specify comment for the merge request, add issue reference
    * Perform deliver
    * Make sure the build is not failed because of new changes (verify build e-mail notification). Fix build errors if necessary.
    * Change status of the task to “Under Review”
-   * Set “Reviewed By” field to “Unassigned”
 
 5. Review:
-   * Set “ReviewedBy” to yourself
-   * Review the assigned to work item changeset
-   * Change status of the task to “Done” if the task has no review comments
-   * Change status of the task to “In Progress” if the task has any review comments
+   * Add “Label with your username” to issue
+   * Review the assigned to issue merge request
+   * Change status of the issue to “Done” if the issue has no review comments
+   * Change status of the issue to “In Progress” if the issue has any review comments
