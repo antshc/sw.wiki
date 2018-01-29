@@ -27,4 +27,6 @@ Development of the assigned task contains the following steps:
    * Change status of the issue to “Done” if the issue has no review comments
    * Change status of the issue to “In Progress” if the issue has any review comments
 
+### Task Flow Diagram
+
 ![Development Task Flow](https://github.com/khdevnet/warehouse/blob/master/docs/DevelopmentTaskFlow.png)
