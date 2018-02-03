@@ -3,27 +3,53 @@
   <td>Document status</td><td>DRAFT</td>
 </tr>
 <tr>
-  <td>Document owner</td><td>[Anton Shcherbyna](https://github.com/khdevnet)</td>
+  <td>Document owner</td><td><a href="https://github.com/khdevnet">Anton Shcherbyna</a></td>
 </tr>
 <tr>
-  <td>Designer</td><td>[Anton Shcherbyna](https://github.com/khdevnet)</td>
+  <td>Designer</td><td><a href="https://github.com/khdevnet">Anton Shcherbyna</a></td>
 </tr>
 </table>
 
-### Development Cluster
-[Warehouse Home Page](http://12.29.25.31:4200)
+### Warehouse home pages
+ 
+* [Development Home Page](http://13.29.25.31:4200)
+* [Production Home Page](http://13.29.25.31:4200)
 
-![Warehouse Development  Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
+# Development Cluster
 
-### Production Cluster
-[Warehouse Home Page](http://13.29.25.31:4200)
+![Warehouse Development Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
 
-![Warehouse Production   Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
+### Master, Node1, Node2 Servers Specification
+* Red Hat Enterprise Linux
+* Opteron X3421 2.1 GHz
+* 4GB DDR4
+* 16GB Max Memory Capacity
+* 500GB
+* 1 built-in power supply Multi-output
 
-### Workstation Specification
+### NFS Server Specification
+* Red Hat Enterprise Linux
+* Opteron X3421 2.1 GHz
+* 4GB DDR4
+* 16GB Max Memory Capacity
+* 1TB
+* 1 built-in power supply Multi-output
+
+# Production Cluster
+![Warehouse Production Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
+
+### Master, Node1, Node2 Servers Specification
 * Red Hat Enterprise Linux
 * Opteron X3421 2.1 GHz
 * 8GB DDR4
 * 32GB Max Memory Capacity
+* 1TB
+* 1 built-in power supply Multi-output
+
+### NFS Server Specification
+* Red Hat Enterprise Linux
+* Opteron X3421 2.1 GHz
+* 4GB DDR4
+* 16GB Max Memory Capacity
 * 1TB
 * 1 built-in power supply Multi-output
