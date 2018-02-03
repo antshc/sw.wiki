@@ -10,7 +10,7 @@
 </tr>
 </table>
 
-## Highlevel Architecture Vision
+## High Level Architecture Vision
 ![Highlevel Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/Architecture/HighlevelArchitectureVision.png)
 
 ## Components
