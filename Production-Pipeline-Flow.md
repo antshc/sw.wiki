@@ -10,7 +10,7 @@
 </tr>
 </table>
 
-## Continuous Deployment Pipeline Flow 
+## Continuous Delivery Pipeline Flow 
 The current flow is triggered by a code push in the repository.
 
 ![Production Continuous Delivery Pipeline Flow ](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionContiniousDelivery.png)
