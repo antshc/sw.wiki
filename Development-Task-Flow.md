@@ -29,4 +29,4 @@ Development of the assigned task contains the following steps:
 
 ### Task Flow Diagram
 
-![Development Task Flow](https://github.com/khdevnet/warehouse/blob/master/docs/DevelopmentTaskFlow.png)
+![Development Task Flow](https://github.com/khdevnet/warehouse/blob/master/docs/Process/DevelopmentTaskFlow.png)
