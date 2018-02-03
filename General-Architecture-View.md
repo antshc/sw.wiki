@@ -21,3 +21,6 @@
 
 ## Contracts
 * [Frontend > GraphQL]()
+
+## Future Improvments
+* Add "Message bus" to avoid concurrency entity updating 
