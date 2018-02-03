@@ -17,7 +17,7 @@
 
 # Development Cluster
 
-![Warehouse Development Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
+![Warehouse Development Servers Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
 
 #### Master, Node1, Node2 Servers Specification
 * Red Hat Enterprise Linux
@@ -36,7 +36,7 @@
 * 1 built-in power supply Multi-output
 
 # Production Cluster
-![Warehouse Production Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
+![Warehouse Production Servers Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
 
 #### Master, Node1, Node2 Servers Specification
 * Red Hat Enterprise Linux
@@ -55,4 +55,5 @@
 * 1 built-in power supply Multi-output
 
 # Setting Up Instructions
-* [Setting Up NFS](https://github.com/khdevnet/warehouse/wiki/Setting-up-NFS)
+* [Setting up NFS](https://github.com/khdevnet/warehouse/wiki/Setting-up-NFS)
+* [Setting up Kubeadmin](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
