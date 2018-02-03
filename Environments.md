@@ -10,12 +10,12 @@
 </tr>
 </table>
 
-### Environment endpoints
+## Environment endpoints
  
 * [Development](http://13.29.25.31:4200)
 * [Production](http://13.29.25.31:4200)
 
-### Development Cluster
+## Development Cluster
 
 ![Warehouse Development Servers Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
 
@@ -35,7 +35,7 @@
 * 1TB
 * 1 built-in power supply Multi-output
 
-### Production Cluster
+## Production Cluster
 ![Warehouse Production Servers Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
 
 #### Master, Node1, Node2 Servers Specification
@@ -54,6 +54,6 @@
 * 1TB
 * 1 built-in power supply Multi-output
 
-### Setting Up Instructions
+## Setting Up Instructions
 * [Setting up NFS](https://github.com/khdevnet/warehouse/wiki/Setting-up-NFS)
 * [Setting up Kubeadmin](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
