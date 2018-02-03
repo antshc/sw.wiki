@@ -20,7 +20,8 @@
 * [Products Component](https://github.com/khdevnet/warehouse-products) - provides an API for Products CRUD operations
 
 ## Contracts
-* [Frontend > GraphQL]()
+* [Frontend > GraphQL](https://github.com/khdevnet/warehouse-graphql/wiki/GraphQL-API--Specification)
+* GraphQL > Products
 
 ## Future Improvments
 * Add "Message bus" to avoid concurrency entity updating 
