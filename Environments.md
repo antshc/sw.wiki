@@ -10,16 +10,16 @@
 </tr>
 </table>
 
-### Warehouse home pages
+### Environment endpoints
  
-* [Development Home Page](http://13.29.25.31:4200)
-* [Production Home Page](http://13.29.25.31:4200)
+* [Development](http://13.29.25.31:4200)
+* [Production](http://13.29.25.31:4200)
 
 # Development Cluster
 
 ![Warehouse Development Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/DevelopmentEnvironment.png)
 
-### Master, Node1, Node2 Servers Specification
+#### Master, Node1, Node2 Servers Specification
 * Red Hat Enterprise Linux
 * Opteron X3421 2.1 GHz
 * 4GB DDR4
@@ -27,7 +27,7 @@
 * 500GB
 * 1 built-in power supply Multi-output
 
-### NFS Server Specification
+#### NFS Server Specification
 * Red Hat Enterprise Linux
 * Opteron X3421 2.1 GHz
 * 4GB DDR4
@@ -38,7 +38,7 @@
 # Production Cluster
 ![Warehouse Production Servers Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/MaintenanceSupport/ProductionEnvironment.png)
 
-### Master, Node1, Node2 Servers Specification
+#### Master, Node1, Node2 Servers Specification
 * Red Hat Enterprise Linux
 * Opteron X3421 2.1 GHz
 * 8GB DDR4
@@ -46,10 +46,13 @@
 * 1TB
 * 1 built-in power supply Multi-output
 
-### NFS Server Specification
+#### NFS Server Specification
 * Red Hat Enterprise Linux
 * Opteron X3421 2.1 GHz
 * 4GB DDR4
 * 16GB Max Memory Capacity
 * 1TB
 * 1 built-in power supply Multi-output
+
+# Setting Up Instructions
+* [Setting Up NFS](https://github.com/khdevnet/warehouse/wiki/Setting-up-NFS)
